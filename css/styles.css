@@ -1,0 +1,17 @@
+body {
+  background-color: #f4f6f8;
+}
+
+h1 {
+  font-weight: bold;
+}
+p {
+  line-height: 1.6;
+}
+a {
+  color: #1a73e8;
+  text-decoration: none;
+}
+a:hover {
+  text-decoration: underline;
+}
